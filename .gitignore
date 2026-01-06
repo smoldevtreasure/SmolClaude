@@ -1,0 +1,22 @@
+# Build artifacts
+.build/
+DerivedData/
+*.xcuserstate
+
+# Xcode
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+
+# Swift Package Manager
+.swiftpm/
+Packages/
+
+# macOS
+.DS_Store
+*.dSYM.zip
+*.dSYM
+
+# IDE
+*.idea/
+*.vscode/
