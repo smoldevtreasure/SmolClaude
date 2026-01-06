@@ -1,0 +1,16 @@
+#!/bin/bash
+
+# Smol Claude Launcher
+APP_PATH="$HOME/Library/Developer/Xcode/DerivedData/SmolClaude-aswjhunbubdpytebbqwwrgrfehme/Build/Products/Debug/SmolClaude.app"
+
+if [ "$1" = "claude" ]; then
+    if [ -d "$APP_PATH" ]; then
+        open "$APP_PATH"
+    else
+        echo "SmolClaude.app not found. Build the project first in Xcode."
+        exit 1
+    fi
+else
+    echo "Usage: smol claude"
+    echo "  Launch the Smol Claude companion app"
+fi
